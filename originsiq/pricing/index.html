@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ExcursionsIQ Plans &amp; Pricing — OriginsIQ</title>
-<meta name="description" content="ExcursionsIQ plans and pricing: Base, Professional and Enterprise. Priced on capability, built for every size of shore excursion operation.">
+<meta name="description" content="ExcursionsIQ plans and pricing: Core, Pro and Max. Priced on capability, built for every size of shore excursion operation.">
 
 <!-- Favicon -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-56 -56 112 112'%3E%3Crect x='-56' y='-56' width='112' height='112' rx='24' fill='%230F1E35'/%3E%3Ccircle cx='0' cy='0' r='42' fill='none' stroke='white' stroke-width='9'/%3E%3Ccircle cx='-16' cy='-14' r='9' fill='%233B82F6'/%3E%3C/svg%3E">
@@ -664,6 +664,7 @@ nav:not(.solid) .nav-ham span{background:#0B1B33}
 .plan .price{font-weight:800;font-size:46px;line-height:1;color:#0B1B33;letter-spacing:-1px}
 .plan .price small{font-size:14px;font-weight:500;color:#4A6483;letter-spacing:0}
 .plan .ports{color:#4A6483;font-size:13.5px;border-top:1px solid rgba(37,99,235,.14);padding-top:12px}
+.plan .bill{color:#4A6483;font-size:13.5px;margin:8px 0 12px}.plan .onb{color:#0C6B63;font-weight:600;font-size:13.5px;margin:-6px 0 12px}
 .plan ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px;color:#12294A}
 .plan li{display:flex;gap:10px;line-height:1.5}
 .plan li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#00A88F;margin-top:7px}
@@ -686,13 +687,25 @@ nav:not(.solid) .nav-ham span{background:#0B1B33}
 .plan .fl li small{display:block;color:#4A6483;font-size:12.5px;line-height:1.4;margin-top:1px}
 .plan .fl li::before{width:6px;height:6px;margin-top:8px}
 
-.addons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.addons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
 .addons div{background:#fff;border:1px solid #D6E3F3;border-radius:14px;padding:16px 18px;color:#193157}
 .addons b{display:block;font-size:20px;font-weight:700}
 .addons span{color:#4A6483;font-size:14px}
 .addh{text-align:center;color:#193157;font-weight:700;font-size:17px;margin-top:34px}
+@media(max-width:1100px){.addons{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.addons{grid-template-columns:1fr}}
 .pnote{text-align:center;color:#4A6483;font-size:13.5px;margin-top:20px}
+.onbx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.onbx div{background:#fff;border:1px solid #D6E3F3;border-radius:14px;padding:20px 18px;color:#193157;display:flex;flex-direction:column;gap:4px;min-width:0}
+.onbx .pl{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#2563EB}
+.onbx b{font-size:30px;font-weight:700;line-height:1.1;color:#0B1B33}
+.onbx .sub{font-size:13.5px;color:#4A6483}
+.onbx .alt{margin-top:10px;padding-top:10px;border-top:1px solid #E3ECF7;font-size:14px;color:#193157;line-height:1.5}
+.onb-g{max-width:760px;margin:26px auto 0;background:rgba(37,99,235,.07);border:1px solid rgba(37,99,235,.28);border-radius:14px;padding:20px 24px;text-align:left;color:#193157}
+.onb-g>b{display:block;font-size:15px;margin-bottom:6px;color:#0B1B33}
+.onb-g p{margin:0;font-size:15.5px;line-height:1.65}
+@media(max-width:900px){.onbx{grid-template-columns:1fr}}
+
 .unl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
 .unl div{background:rgba(255,255,255,.05);border:1px solid var(--border2);border-radius:14px;padding:18px;font-weight:600;color:var(--white);font-size:15px}
 .unl small{display:block;font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:.14em;color:var(--teal);margin-bottom:6px;font-weight:500}
@@ -794,7 +807,7 @@ nav.solid{border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 8px 22px -1
 .hc-tag{font-size:12px}
 .tp-foot{font-size:12px}
 .plan ul,.ret li{font-size:16px}
-.plan .tag{font-size:16px}.plan .ports{font-size:14.5px}.plan .price small{font-size:15px}
+.plan .tag{font-size:16px}.plan .ports{font-size:14.5px}.plan .bill{font-size:14.5px}.plan .onb{font-size:14.5px}.plan .price small{font-size:15px}
 .pnote{font-size:14.5px}.moment p{font-size:16px}.moment .pain{font-size:13.5px}
 .chips span{font-size:15px}
 details.cmp table{font-size:15px}details.cmp th{font-size:13.5px}details.cmp tr.sec td{font-size:12.5px}
@@ -900,26 +913,46 @@ details.cmp table{font-size:15px}details.cmp th{font-size:13.5px}details.cmp tr.
     </div>
     <div class="plans">
       <article class="plan sr d1"><div class="ptop"><canvas class="xc" data-k="base" aria-label="The day board: a file arrives, tours snap into place and are dispatched" title="Click to replay"></canvas>
-        <h3>Base</h3><div class="tag">A single port, run properly.</div>
-        <div class="price">$99 <small>/ month</small></div>
+        <h3>Core</h3><div class="tag">A single port, run properly.</div>
+        <div class="price">$82 <small>/ month</small></div><div class="bill">billed annually · $99 monthly</div>
         <div class="ports">1 port included · add more any time</div>
-        <ul><li>Live cruise schedules</li><li>Excursion profiles, with each cruise line's own codes and names</li><li>Allocation files read for you</li><li>Day Builder, dispatch and same-day reconciliation</li><li>Every vehicle, guide and role, with portals</li><li>Guide scheduling and dispatch reports</li><li>Eve, the AI assistant</li></ul><a class="go" href="../index.html#cta">Book a demo</a></div><details class="full"><summary><span class="fo">See every feature</span><span class="fc">Hide features</span></summary><div class="fl"><div class="fg">Allowance</div><ul><li><span><b>5,000 Eve AI credits</b><small>Included every month; each extra port adds +5,000</small></span></li><li><span><b>5 GB storage</b><small>One allowance for your records and documents</small></span></li><li><span><b>90 days of Eve conversation history</b></span></li></ul><div class="fg">Schedules and allocations</div><ul><li><span><b>Live cruise schedules</b></span></li><li><span><b>Schedules for the major cruise lines</b></span></li><li><span><b>Allocation import and auto-parse</b></span></li><li><span><b>Import conflict detection</b></span></li><li><span><b>Seat-level capacity and oversell alerts</b></span></li></ul><div class="fg">Excursion profiles</div><ul><li><span><b>A master profile for every excursion</b></span></li><li><span><b>Guide, crew and vehicle requirements</b></span></li><li><span><b>Each cruise line's own listing</b></span></li><li><span><b>Shared tours and change history</b></span></li></ul><div class="fg">Planning and dispatch</div><ul><li><span><b>Tour Planner</b></span></li><li><span><b>Day Builder</b></span></li><li><span><b>Day operations and dispatch</b></span></li><li><span><b>Dispatch and end-of-day reports</b></span></li><li><span><b>Operational reconciliation</b></span></li></ul><div class="fg">People and vehicles</div><ul><li><span><b>Guide and staff assignment</b></span></li><li><span><b>Vehicle and mobile asset register</b></span></li><li><span><b>Multiple vehicles per tour</b></span></li><li><span><b>Guests per vehicle and per excursion</b></span></li><li><span><b>Vendor and staff roles per vehicle</b></span></li><li><span><b>Route and timing per vehicle</b></span></li><li><span><b>Guide assignment per vehicle</b></span></li><li><span><b>Guide, staff and venue portals</b></span></li><li><span><b>Permissions you set per role</b></span></li></ul><div class="fg">Communications and safety</div><ul><li><span><b>Your own name on outbound email</b></span></li><li><span><b>Incident reporting</b></span></li></ul><div class="fg">Reports and data</div><ul><li><span><b>Operational reports and export, CSV and PDF</b></span></li><li><span><b>Mobile ready: phone and tablet</b></span></li><li><span><b>Records kept for as long as you are with us</b></span></li><li><span><b>Export when you leave</b></span></li></ul><div class="fg">Eve</div><ul><li><span><b>Eve, the AI assistant</b><small>Ask about your whole operation: schedules, guides, vehicles, capacity and more. Eve answers from your own data, drafts the work, and suggests the next step for you to approve</small></span></li></ul></div></details></article>
+        <ul><li>Live cruise schedules</li><li>Excursion profiles, with each cruise line's own codes and names</li><li>Allocation files read for you</li><li>Day Builder, dispatch and same-day reconciliation</li><li>Every vehicle, guide and role, with portals</li><li>Guide scheduling and dispatch reports</li><li>Eve, the AI assistant</li></ul><a class="go" href="../index.html#cta">Book a demo</a></div><details class="full"><summary><span class="fo">See every feature</span><span class="fc">Hide features</span></summary><div class="fl"><div class="fg">Allowance</div><ul><li><span><b>5,000 Eve AI credits</b><small>Included every month; each extra port adds +5,000</small></span></li><li><span><b>10 GB storage</b><small>One allowance for your records and documents</small></span></li></ul><div class="fg">Schedules and allocations</div><ul><li><span><b>Live cruise schedules</b></span></li><li><span><b>Schedules for the major cruise lines</b></span></li><li><span><b>Allocation import and auto-parse</b></span></li><li><span><b>Import conflict detection</b></span></li><li><span><b>Seat-level capacity and oversell alerts</b></span></li></ul><div class="fg">Excursion profiles</div><ul><li><span><b>A master profile for every excursion</b></span></li><li><span><b>Guide, crew and vehicle requirements</b></span></li><li><span><b>Each cruise line's own listing</b></span></li><li><span><b>Shared tours and change history</b></span></li></ul><div class="fg">Planning and dispatch</div><ul><li><span><b>Tour Planner</b></span></li><li><span><b>Day Builder</b></span></li><li><span><b>Day operations and dispatch</b></span></li><li><span><b>Dispatch and end-of-day reports</b></span></li><li><span><b>Operational reconciliation</b></span></li></ul><div class="fg">People and vehicles</div><ul><li><span><b>Guide and staff assignment</b></span></li><li><span><b>Vehicle and mobile asset register</b></span></li><li><span><b>Multiple vehicles per tour</b></span></li><li><span><b>Guests per vehicle and per excursion</b></span></li><li><span><b>Vendor and staff roles per vehicle</b></span></li><li><span><b>Route and timing per vehicle</b></span></li><li><span><b>Guide assignment per vehicle</b></span></li><li><span><b>Guide, staff and venue portals</b></span></li><li><span><b>Permissions you set per role</b></span></li></ul><div class="fg">Communications and safety</div><ul><li><span><b>Your own name on outbound email</b></span></li><li><span><b>Incident reporting</b></span></li></ul><div class="fg">Reports and data</div><ul><li><span><b>Operational reports and export, CSV and PDF</b></span></li><li><span><b>Mobile ready: phone and tablet</b></span></li><li><span><b>Records kept for as long as you are with us</b></span></li><li><span><b>Export when you leave</b></span></li></ul><div class="fg">Eve</div><ul><li><span><b>Eve, the AI assistant</b><small>Ask about your whole operation: schedules, guides, vehicles, capacity and more. Eve answers from your own data, drafts the work, and suggests the next step for you to approve</small></span></li></ul></div></details></article>
       <article class="plan pro sr d2"><div class="ptop"><span class="badge">MOST OPERATORS</span>
         <canvas class="xc" data-k="pro" aria-label="The intelligence layer grows beside the day board: forecasts, margin and Eve monitoring" title="Click to replay"></canvas>
-        <h3>Professional</h3><div class="tag">The intelligence layer and the commercial tools.</div>
-        <div class="price">$499 <small>/ month</small></div>
-        <div class="ports">5 ports included · add more any time</div>
-        <ul><li><b>Everything in Base, plus</b></li><li>Eve monitoring agents that run every day</li><li>Port news and weather alerts</li><li>Pricing, costing and margin on every excursion profile</li><li>Financial reporting, forecasts and revenue projection</li><li>Guide and guest ratings</li></ul><a class="go" href="../index.html#cta">Book a demo</a></div><details class="full"><summary><span class="fo">See every feature</span><span class="fc">Hide features</span></summary><div class="fl"><div class="fx">Everything in Base, plus</div><div class="fg">Allowance</div><ul><li><span><b>50,000 Eve AI credits</b><small>Included every month; each extra port adds +10,000</small></span></li><li><span><b>25 GB storage</b><small>One allowance for your records and documents</small></span></li><li><span><b>1 year of Eve conversation history</b></span></li></ul><div class="fg">Excursion profiles: price, cost and margin</div><ul><li><span><b>Pricing on every profile</b></span></li><li><span><b>Itemised costs on every profile</b></span></li><li><span><b>Margin on each excursion</b></span></li></ul><div class="fg">Fleet and quality</div><ul><li><span><b>Vehicle and asset scheduling</b></span></li><li><span><b>Guide ratings</b></span></li><li><span><b>Guest ratings</b></span></li></ul><div class="fg">Intelligence</div><ul><li><span><b>Eve monitoring agents</b></span></li><li><span><b>Sail-time proximity warning</b></span></li><li><span><b>Port news and weather alerts</b></span></li><li><span><b>Intelligence Advisor</b></span></li></ul><div class="fg">Forecasting and drafting</div><ul><li><span><b>Capacity forecast</b></span></li><li><span><b>Revenue projection</b></span></li><li><span><b>Eve-drafted communications</b></span></li><li><span><b>Eve-generated reports and email</b></span></li></ul><div class="fg">Commercial</div><ul><li><span><b>Pricing management</b></span></li><li><span><b>Multi-currency and rate overrides</b></span></li><li><span><b>Vendor management and costing</b></span></li><li><span><b>Financial reporting</b></span></li><li><span><b>Margin analysis per call</b></span></li></ul><div class="fg">Planning</div><ul><li><span><b>Schedule Builder</b></span></li></ul></div></details></article>
+        <h3>Pro</h3><div class="tag">The intelligence layer and the commercial tools.</div>
+        <div class="price">$291 <small>/ month</small></div><div class="bill">billed annually · $349 monthly</div>
+        <div class="ports">1 port included · add more any time</div>
+        <ul><li><b>Everything in Core, plus</b></li><li>Eve monitoring agents that run every day</li><li>Port news and weather alerts</li><li>Pricing, costing and margin on every excursion profile</li><li>Financial reporting, forecasts and revenue projection</li><li>Guide and guest ratings</li><li>Team Chat, custom workflows and a Document Library</li></ul><a class="go" href="../index.html#cta">Book a demo</a></div><details class="full"><summary><span class="fo">See every feature</span><span class="fc">Hide features</span></summary><div class="fl"><div class="fx">Everything in Core, plus</div><div class="fg">Allowance</div><ul><li><span><b>30,000 Eve AI credits</b><small>Included every month; each extra port adds +5,000</small></span></li><li><span><b>50 GB storage</b><small>One allowance for your records and documents</small></span></li></ul><div class="fg">Excursion profiles: price, cost and margin</div><ul><li><span><b>Pricing on every profile</b></span></li><li><span><b>Itemised costs on every profile</b></span></li><li><span><b>Margin on each excursion</b></span></li></ul><div class="fg">Fleet and quality</div><ul><li><span><b>Vehicle and asset scheduling</b></span></li><li><span><b>Guide ratings</b></span></li><li><span><b>Guest ratings</b></span></li></ul><div class="fg">Intelligence</div><ul><li><span><b>Eve monitoring agents</b></span></li><li><span><b>Sail-time proximity warning</b></span></li><li><span><b>Port news and weather alerts</b></span></li><li><span><b>Intelligence Advisor</b></span></li></ul><div class="fg">Forecasting and drafting</div><ul><li><span><b>Capacity forecast</b></span></li><li><span><b>Revenue projection</b></span></li><li><span><b>Eve-drafted communications</b></span></li><li><span><b>Eve-generated reports and email</b></span></li></ul><div class="fg">Commercial</div><ul><li><span><b>Pricing management</b></span></li><li><span><b>Multi-currency and rate overrides</b></span></li><li><span><b>Vendor management and costing</b></span></li><li><span><b>Financial reporting</b></span></li><li><span><b>Margin analysis per call</b></span></li></ul><div class="fg">Planning</div><ul><li><span><b>Schedule Builder</b></span></li></ul><div class="fg">Eve and languages</div><ul><li><span><b>Eve Voice</b></span></li><li><span><b>Spanish and Italian</b></span></li></ul><div class="fg">Platform</div><ul><li><span><b>Team Chat, with Eve in the room</b></span></li><li><span><b>Custom workflows</b></span></li><li><span><b>Document Library</b></span></li></ul></div></details></article>
       <article class="plan sr d3"><div class="ptop"><canvas class="xc" data-k="ent" aria-label="The team layer grows beside both: team chat with Eve, workflows and a document library" title="Click to replay"></canvas>
-        <h3>Enterprise</h3><div class="tag">For multi-port operations.</div>
-        <div class="price"><small>From</small> $999 <small>/ month</small></div>
-        <div class="ports">15 ports included · add more any time</div>
-        <ul><li><b>Everything in Professional, plus</b></li><li>Team Chat, with Eve in the room</li><li>Custom workflows built around how you run</li><li>A Document Library your team, and Eve, can read</li></ul><a class="go" href="../index.html#cta">Talk to us</a></div><details class="full"><summary><span class="fo">See every feature</span><span class="fc">Hide features</span></summary><div class="fl"><div class="fx">Everything in Professional, plus</div><div class="fg">Allowance</div><ul><li><span><b>100,000 Eve AI credits</b><small>Included every month; each extra port adds +10,000</small></span></li><li><span><b>100 GB storage</b><small>One allowance for your records and documents</small></span></li><li><span><b>3 years of Eve conversation history</b></span></li></ul><div class="fg">Platform</div><ul><li><span><b>Team Chat, with Eve in the room</b></span></li><li><span><b>Custom workflows</b></span></li><li><span><b>Document Library</b></span></li></ul></div></details></article>
+        <h3>Max</h3><div class="tag">For multi-port operations.</div>
+        <div class="price">$559 <small>/ month</small></div><div class="bill">billed annually · $669 monthly</div>
+        <div class="ports">3 ports included · add more any time</div>
+        <ul><li><b>Everything in Pro, sized for an operation running several ports</b></li><li>$75 for each port after the third</li><li>75,000 Eve AI credits a month</li><li>200 GB of storage</li><li><i>Nothing in Pro is missing from Max.</i></li></ul><a class="go" href="../index.html#cta">Book a demo</a></div><details class="full"><summary><span class="fo">See every feature</span><span class="fc">Hide features</span></summary><div class="fl"><div class="fx">Everything in Pro</div><div class="fg">Allowance</div><ul><li><span><b>75,000 Eve AI credits</b><small>Included every month; each extra port adds +5,000</small></span></li><li><span><b>200 GB storage</b><small>One allowance for your records and documents</small></span></li></ul></div></details></article>
     </div>
     <h3 class="addh sr">Add what you need, when you need it</h3>
-    <div class="addons sr"><div><b>$75 / month</b><span>Each extra port</span></div><div><b>$25</b><span>Per 5,000 extra Eve AI credits</span></div><div><b>$10</b><span>Per extra 10 GB of storage</span></div></div>
-    <p class="pnote sr">Prices in USD per month, excluding tax. Save with annual billing. A one-time onboarding fee covers setup and training.</p>
+    <div class="addons sr"><div><b>$99 / month</b><span>Each extra port on Core and Pro</span></div><div><b>$75 / month</b><span>Each extra port on Max</span></div><div><b>$25</b><span>Per 5,000 extra Eve AI credits</span></div><div><b>$10</b><span>Per extra 10 GB of storage</span></div></div>
+    <p class="pnote sr">Prices in USD per month, excluding tax. Headline prices are billed annually, with the monthly price shown beneath. Onboarding is a separate one-time charge, shown below.</p>
+    <p class="pnote sr" style="font-weight:600;color:#193157;margin-top:10px">Support, 24/7: every plan includes round-the-clock help through the support centre built into ExcursionsIQ, plus email support.</p>
     
+  </div>
+</div>
+
+<!-- ONBOARDING -->
+<div class="lt section" style="padding-top:64px">
+  <div class="section-inner" style="max-width:980px;text-align:center">
+    <div class="kicker blue sr" style="color:#2563EB">Onboarding · a separate one-time charge</div>
+    <h2 class="section-h sr"><span class="sh-bold">We carry the risk of setting you up,</span><span class="sh-bold sh-accent">not you.</span></h2>
+    <p class="section-p sr">Setup, migrating your own data and training your team are all inside the one-time fee. We load your real files and stay with you until a full operating day runs end to end.</p>
+    <div class="onbx sr">
+      <div><span class="pl">Core</span><b>$250</b><span class="sub">one-time, paid upfront</span><span class="alt">or 6 monthly payments of $50<br>($300 in total)</span></div>
+      <div><span class="pl">Pro</span><b>$1,250</b><span class="sub">one-time, paid upfront</span><span class="alt">or 6 monthly payments of $250<br>($1,500 in total)</span></div>
+      <div><span class="pl">Max</span><b>$1,750</b><span class="sub">one-time, paid upfront</span><span class="alt">or 6 monthly payments of $350<br>($2,100 in total)</span></div>
+    </div>
+    <p class="pnote sr" style="margin-top:14px">Pay it all upfront, or spread it over six months alongside your subscription. Spreading it adds 20%.</p>
+    <div class="onb-g sr">
+      <b>30-day money-back guarantee</b>
+      <p>If ExcursionsIQ is not right for you, tell us within 30 days of starting your plan and we will refund your onboarding fee <b>in full</b>.</p>
+    </div>
   </div>
 </div>
 
